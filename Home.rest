@@ -13,9 +13,13 @@ Event driven programming in C
 +------------+--------------------------------------------------------------------------------------+
 |port        |Portable definitions to allow cross compilation on multiple operating systems         |
 +------------+--------------------------------------------------------------------------------------+
+|sha1        |SHA1 generator, based on the reference implementation                                 |
++------------+--------------------------------------------------------------------------------------+
 |sxe         |Event driven interface to TCP, UDP and low level timers                               |
 +------------+--------------------------------------------------------------------------------------+
 |sxe-cstr    |Counted strings with buffer overflow protection                                       |
++------------+--------------------------------------------------------------------------------------+
+|sxe-hash    |Hash tables with position independence, layered on top of pools                       |
 +------------+--------------------------------------------------------------------------------------+
 |sxe-list    |Link lists with position independence                                                 |
 +------------+--------------------------------------------------------------------------------------+
