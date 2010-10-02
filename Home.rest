@@ -7,7 +7,7 @@ Event driven programming in C
 Links
 .....
 
-   * `Performance Comparison with nginx<http://simonhf.wordpress.com/2010/10/02/nginx-versus-sxe-hello-world/>`_
+   * Performance Comparison with nginx: <http://simonhf.wordpress.com/2010/10/02/nginx-versus-sxe-hello-world/>
 
 +------------+--------------------------------------------------------------------------------------+
 |Package     |Description                                                                           |
