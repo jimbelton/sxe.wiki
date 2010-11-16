@@ -10,7 +10,7 @@ Links
 .....
 
    * Performance Comparison with nginx: <http://simonhf.wordpress.com/2010/10/02/nginx-versus-sxe-hello-world/>
-   * [[HowToGitHub][How to use github]]
+   * [[HowToUseGitHub]]
 
 What is SXE?
 ............
