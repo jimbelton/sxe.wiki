@@ -1,6 +1,3 @@
-Project SXE
-===========
-
 For an overview of the various sub-libraries, refer to the [Features of SXE](https://github.com/jimbelton/sxe/wiki/Features-of-SXE) page.
 
 You can find additional information here:
