@@ -1,8 +1,0 @@
-
-Project SXE
-===========
-
-The best place to learn about SXE is on the project web site: <http://libsxe.org/foswiki/bin/view/Libsxe/WebHome>. You can find additional information at:
-   * Performance Comparison with nginx: <http://simonhf.wordpress.com/2010/10/02/nginx-versus-sxe-hello-world/>
-   * Beginner's Tutorial: <http://cintothecloud.com/>
-   * [[HowToUseGitHub]]
