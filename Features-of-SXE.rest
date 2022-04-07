@@ -1,17 +1,19 @@
-+---------+--------------------------------------------+
-|Component|Description                                 |
-+=========+============================================+
-|libsxe   |Event driven programming library            |
-+---------+--------------------------------------------+
-|mak      |Makefile engine used to build libsxe        |
-+---------+--------------------------------------------+
++---------+----------------------------------------------------------------------------+
+|Component|Description                                                                 |
++=========+============================================================================+
+|libsxe   |Event driven programming library                                            |
++---------+----------------------------------------------------------------------------+
+|mak      |Makefile engine used to build libsxe (now a submodule with its own project) |
++---------+----------------------------------------------------------------------------+
 
 +---------+---------------+--------------------------------------------------------------------------------------+
 |Component|Package        |Description                                                                           |
 +=========+===============+======================================================================================+
 |libsxe   |ev             |Event handling library with fixes                                                     |
+|         +---------------+--------------------------------------------------------------------------------------|
+|         |lookup3        |The hash function used in perl                                                        |                       
 |         +---------------+--------------------------------------------------------------------------------------+
-|         |mock           |Library which allows system calls and function returns to be mocked for testing       |
+|         |mock           |Library which allows system calls and function returns to be mocked for testing; also includes MOCKFAIL macros allowing failures (like memory allocation failures) to be mocked in DEBUG builds       |
 |         +---------------+--------------------------------------------------------------------------------------+
 |         |murmurhash3    |Implements the murmurhash3 non-cryptographic hash function                            |
 |         +---------------+--------------------------------------------------------------------------------------+
@@ -34,6 +36,8 @@
 |         |sxe-http       |Functions for working with HTTP requests and URLs                                     |
 |         +---------------+--------------------------------------------------------------------------------------+
 |         |sxe-httpd      |Simple HTTP web server                                                                |
+|         +---------------+--------------------------------------------------------------------------------------+
+|         |sxe-jitson     |JSON parser/formatter, unicode to UTF-8, and a generic string factory                 |
 |         +---------------+--------------------------------------------------------------------------------------+
 |         |sxe-list       |Linked lists with position independence                                               |
 |         +---------------+--------------------------------------------------------------------------------------+
