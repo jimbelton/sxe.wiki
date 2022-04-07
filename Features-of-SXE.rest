@@ -10,10 +10,10 @@
 |Component|Package        |Description                                                                           |
 +=========+===============+======================================================================================+
 |libsxe   |ev             |Event handling library with fixes                                                     |
-|         +---------------+--------------------------------------------------------------------------------------|
+|         +---------------+--------------------------------------------------------------------------------------+
 |         |lookup3        |The hash function used in perl                                                        |                       
 |         +---------------+--------------------------------------------------------------------------------------+
-|         |mock           |Library which allows system calls and function returns to be mocked for testing; also includes MOCKFAIL macros allowing failures (like memory allocation failures) to be mocked in DEBUG builds                                          |
+|         |mock           |Library which allows system calls and function returns to be mocked for testing; ; also includes MOCKFAIL macros allowing failures (like memory allocation failures) to be mocked in DEBUG builds |
 |         +---------------+--------------------------------------------------------------------------------------+
 |         |murmurhash3    |Implements the murmurhash3 non-cryptographic hash function                            |
 |         +---------------+--------------------------------------------------------------------------------------+
