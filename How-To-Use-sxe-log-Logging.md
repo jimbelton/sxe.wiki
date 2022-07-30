@@ -14,6 +14,7 @@ This logs the message 'Hello, world' at log level 2 (ERROR). The message can be 
 |5|DEBUG|Informational|Used to give more information|
 |6|TRACE|NO EQUIVALENT|Used for entry and exit messages to allow execution to be traced|
 |7|DUMP|Debug|Used to dump packets and provide extra information for debugging the code|
+
 Levels 6 and 7 are only compiled into your code if you specify -DSXE_DEBUG=1 when building. This will be the case if you're using the mak build and run 
 ```
 make debug
